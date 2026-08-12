@@ -1,0 +1,52 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Builds and packaging
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+
+# Local/private configs. Commit only *.example.toml files.
+config.toml
+config.*.toml
+!config.example.toml
+!config.*.example.toml
+
+# Runtime data and local model cache
+models/
+memory_api_m2a_data/
+runtime/
+eval_results/
+result.json
+*.db
+*.db-shm
+*.db-wal
+*.db.lock
+*.lock
+
+# Service runtime artifacts
+*.log
+*.pid
+*.port
+nohup.out
+
+# Local notebooks and editor files
+*.ipynb
+.DS_Store
+.vscode/
+.idea/
+
+# Agent-local instructions
+**/CLAUDE.md

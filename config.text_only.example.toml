@@ -1,0 +1,37 @@
+[llm]
+# Required only for --m2a-update-mode agent or both. Direct mode does not call the LLM.
+model = "gpt-4o-mini"
+base_url = "https://api.openai.com/v1"
+api_key = "YOUR_API_KEY"
+temperature = 0
+max_tokens = 1200
+timeout = 20
+
+[text_embedding]
+# The included text_embedding_server.py exposes an OpenAI-compatible /v1/embeddings endpoint.
+model = "models/all-MiniLM-L6-v2"
+base_url = "http://127.0.0.1:8010/v1"
+api_key = "EMPTY"
+dim = 384
+
+[multimodal_embedding]
+# Leave empty for text-only benchmark serving.
+model = ""
+base_url = ""
+api_key = ""
+
+[memory]
+raw_db_path = "memory_api_m2a_data/default/raw.db"
+semantic_db_path = "memory_api_m2a_data/default/semantic.db"
+reuse_db = true
+max_raw_messages_return = 20
+text_only = true
+
+[chat_agent]
+max_chat_context = 8000
+max_query_iteration = 5
+max_update_iteration = 5
+
+[memory_manager]
+context_window = 5
+max_iteration = 5
